@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: Arial, Helvetica, sans-serif;   
+    }
+.header{
+    background-color: #219ebc;
+    width: 100%;
+    height: 30px;
+    padding: 40px;
+}
+li{
+    list-style: none;
+    color: white;
+}
+a{
+    text-decoration: none;
+    
+}
+.ul{
+    display: flex;
+    gap: 40px;
+    
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+    
+}
+.section{
+   min-width: 100%; 
+    min-height: 600px;
+    border: 2px solid black;
+    background-image: url(./drive-download-20251227T102818Z-1-001/banner-02.jpg);
+    background-repeat: no-repeat;
+    background-position: right;
+    text-align: center;
+    color: white;
+    padding-top: 200px;
+    
+}
+.section p{
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.section h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+button{
+    background-color: transparent;
+    border: 1px solid #219ebc;
+    border-radius: 20px;
+    color: #219ebc;
+    padding: 10px;
+    margin-bottom: 100px;
+}
+.explore{
+    display: flex;
+    justify-content: space-between;
+    /* gap: 100px; */
+    background-color: white;
+    width: 90%;
+   max-width: 1400px;
+   height: 100px;
+   margin: 0 auto;
+   /* margin-left: 60px; */
+   border-radius: 48px;   
+   padding-left: 30px;
+   color: #219ebc;
+
+}
+.pop{
+    height: 50px;
+    width: 50px;
+    border: 1px solid #219ebc;
+    border-radius: 50%;
+    /* margin-left: 20px; */
+    justify-content: center;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    /* padding-left: 4px; */
+    
+    
+}
+.popinfo p{
+color: grey;
+}
+.popinfo{
+     margin-top: 23px;
+}
+.ppop{
+    display: flex;
+    gap: 15px;
+}
+.terinfo p{
+color: grey;
+}
+.ter{
+    height: 50px;
+    width: 50px;
+    border: 1px solid #219ebc;
+    border-radius: 50%;
+    /* margin-left: 20px; */
+    justify-content: center;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    /* padding-left: 4px; */
+    
+    
+}
+.terinfo{
+     margin-top: 23px;
+}
+.teritory{
+    display: flex;
+    gap: 15px;
+}
+
+.avginfo p{
+color: grey;
+}
+.avg{
+    height: 50px;
+    width: 50px;
+    border: 1px solid #219ebc;
+    border-radius: 50%;
+    /* margin-left: 20px; */
+    justify-content: center;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+        /* padding-left: 4px; */     
+}
+.avginfo{
+     margin-top: 23px;
+}
+.avgprice{
+    display: flex;
+    gap: 15px;
+}
+.btn{
+     background-color: #219ebc;
+    /* border: 1px solid #219ebc; */
+    border-radius: 40px;
+    color:white;
+    /* padding: 13px 20px; */
+    margin-right:30px ;
+     margin-top: 25px;
+    /* align-items: center; */ 
+}
+.border-steps{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+.border-steps div{
+    flex: 1;
+    text-align: center;
+    border-top: 2px solid #ccc;
+    padding-top: 10px;
+    color: #219ebc;
+    font-weight: bold;
+}
+.border-steps div:not(:last-child){
+    margin-right: 50px;
+}
+.info{
+    width: 600px;
+    height: 100px;
+    /* border: 1px solid black; */
+    margin-left: 60px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.info p{
+    color: gray;
+}
+.img{
+    height: 300px;
+    width: 300px;
+    background-image: url(./drive-download-20251227T102818Z-1-001/country-01.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    margin-left: 60px;
+    
+}
+.person{
+    display: flex;
+    color: gray;
+    gap: 4px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.person p{
+    color: gray;
+    display: block;
+}
+.person img{
+    height: 30px;
+    width: 30px;
+    
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+}
+.para{
+    /* margin-top: 0; */
+    padding-top: 1px;
+}
+.ss h1,.ss p,.para p{
+  margin: 0;
+  padding: 0;
+  
+}
+.ss{
+    display: flex;
+    justify-content: space-between;
+}
+.ss h1{
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+/* .ss p{
+    margin: 0;
+}  */
+.swi{
+    display: flex;
+    gap: 20px;
+    margin-top: 30px;
+}
+#para{
+    width: 500px; 
+    height: 80px; 
+    /* margin-bottom: 30px; */
+    color: gray;
+     margin: 0;
+     line-height: 1.5; 
+     font-size:large;
+}
+.img2{
+    height: 300px;
+    width: 300px;
+    background-image: url(./drive-download-20251227T102818Z-1-001/country-02.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    margin-left: 60px;
+    
+}
+.img3{
+    height: 300px;
+    width: 300px;
+    background-image: url(./drive-download-20251227T102818Z-1-001/country-03.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+    margin-left: 60px;
+    
+}
+.circle{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    border: 1px solid #219ebc;
+    color: #219ebc;
+    font-weight: bold;
+    align-items: center;
+    padding: 18px;
+}
+.circle:hover{
+    background-color: #219ebc;
+    color: white;
+}
+.shape{
+    display: flex;
+    gap: 30px;
+    margin-left: 440px;
+    margin-top: 40px;
+}
+.arrow{
+    font-weight: bolder;
+    color: #219ebc;
+    font-size: 30px;
+    
+}
+.country{
+display: flex;
+}
+.map{
+    width: 500px;
+    height: 700px;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+.map iframe{
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.down{
+    display: flex;
+}
+.down{
+    min-height: 50vh;
+    min-width: 100vw;
+    background: linear-gradient(rgba(33,158,188,0.7),rgba(33,158,188,0.7)),url(./drive-download-20251227T102818Z-1-001/heading-bg.jpg);
+     background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 80px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 100px;
+}
+.down p{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.down h1{
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.book{
+    width: 180px;
+    height: 50px;
+    border-radius: 40px;
+    color: white;
+    border: 1px solid white;
+    margin-top: 80px;
+}
+.foot{
+    max-width: 60px;
+    min-width: 100vw;
+    background-color: #219ebc;
+    color:white;
+    padding: 50px;
+    font-size: larger;
+    font-weight: bolder;
+}
+.foot p{
+margin-left: 500px;
+} 
